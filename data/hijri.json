@@ -9,7 +9,7 @@
       "hijri_month": 7,
       "month_start": "2026-12-11",
       "source": "https://almaaref.org.lb/",
-      "observed_on": "2026-12-11",
+      "observed_on": "2026-12-12",
       "basis": "official published civil-date calendar"
     },
     "sistani": {
@@ -20,7 +20,7 @@
       "hijri_month": 7,
       "month_start": "2026-12-11",
       "source": "https://www.sistani.org/",
-      "observed_on": "2026-12-11",
+      "observed_on": "2026-12-12",
       "basis": "official published civil-date calendar"
     },
     "fadlallah": {
@@ -31,7 +31,7 @@
       "hijri_month": 7,
       "month_start": "2026-12-10",
       "source": "https://www.bayynat.org.lb/prayer-time",
-      "observed_on": "2026-12-11",
+      "observed_on": "2026-12-12",
       "basis": "official published civil-date calendar"
     }
   }
